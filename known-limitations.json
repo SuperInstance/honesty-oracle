@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "note": "Characterised gaps. A known gap does not silence a new T-rule fire. Empty of accepted honesty defects: the five scaffolding crates are findings, not accepted limitations.",
+  "limitations": [
+    {
+      "id": "inverse-pull-off-map",
+      "crate": "inverse-pull",
+      "class": "atlas-absent",
+      "statement": "inverse-pull is absent from atlas.json generated 2026-12-31T06:16:32.107Z; GitHub SuperInstance/inverse-pull returned HTTP 404; the local tree is publish=false. The claim surface scored is the local README + REGIME-TABLE.",
+      "why_not_fixed": "The crate is an unpublished spike. Atlas membership is a map fact, not an honesty pass."
+    },
+    {
+      "id": "atlas-snapshot-lag",
+      "crate": "constraint-vacuity-lint",
+      "class": "atlas-absent",
+      "statement": "constraint-vacuity-lint was pushed 2026-12-31T06:22:49Z; the frozen atlas snapshot was generated 2026-12-31T06:16:32.107Z and does not list it.",
+      "why_not_fixed": "The atlas regenerates every 6h. A bounded prototype pins one snapshot."
+    }
+  ]
+}

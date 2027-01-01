@@ -1,0 +1,1 @@
+{"at": "2027-01-01T04:05:35Z", "receipts": {"interval-core": "Flagged", "determinism-harness": "Flagged", "inverse-pull": "Flagged", "udg-verifier": "Flagged", "weight-journal": "Flagged", "e-process": "Clean", "vacuous-headline": "Flagged", "rate-without-denominator": "Flagged"}, "two_number": {"flagged_over_scaffolding": "5/5", "unknown_over_slice": "0/8"}}

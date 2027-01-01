@@ -1,0 +1,110 @@
+ROOTGATE honesty-oracle msrv=1.70.0 feat=none src=/home/proart/tmp/wt-grok9-oracle/breakthroughs/rnd/honesty-oracle
+--- prereg sidecars
+/home/proart/tmp/wt-grok9-oracle/breakthroughs/rnd/honesty-oracle/PRE-REGISTRATION.md: OK
+--- prereg md hashes
+b8728e87313721f3dc92ee141f01d59b3c377b76f706a5edd216057fb882c5fa  PRE-REGISTRATION.md
+=== stable_test
+   Compiling honest-core v0.1.4
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling polyglot-conformance v0.1.1
+   Compiling constraint-gate v0.1.0
+   Compiling constraint-vacuity-lint v0.1.0
+   Compiling honesty-oracle v0.1.0 (/home/proart/tmp/rootgate/honesty-oracle)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.10s
+     Running unittests src/lib.rs (target/debug/deps/honesty_oracle-1cd3b3b078d19fed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/honesty-oracle.rs (target/debug/deps/honesty_oracle-c79e8c1a2fe8857a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-1449aa0e7e3a3883)
+
+running 10 tests
+test rate_without_denominator_flagged ... ok
+test t1_same_line_pairing_on_frozen_interval_core ... ok
+test t1_cross_row_pairing_does_not_fire ... ok
+test vacuous_headline_d1 ... ok
+test unknown_readme_is_never_clean ... ok
+test lint_self_test ... ok
+test frozen_fixture_hashes_match_preregistration ... ok
+test e_process_clean_one_of_one ... ok
+test scaffolding_five_of_five_flagged ... ok
+test two_number_rules_on_scaffolding ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+   Doc-tests honesty_oracle
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 68) ... ok
+test src/lib.rs - (line 13) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.16s
+
+stable_test_EXIT=0
+=== msrv_test
+   Compiling honest-core v0.1.4
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling constraint-gate v0.1.0
+   Compiling polyglot-conformance v0.1.1
+   Compiling constraint-vacuity-lint v0.1.0
+   Compiling honesty-oracle v0.1.0 (/home/proart/tmp/rootgate/honesty-oracle)
+    Finished test [unoptimized + debuginfo] target(s) in 15.04s
+     Running unittests src/lib.rs (target/debug/deps/honesty_oracle-f664e43300bb9658)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/honesty-oracle.rs (target/debug/deps/honesty_oracle-4c489e8ca00482d5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-2edc83bae75f4221)
+
+running 10 tests
+test rate_without_denominator_flagged ... ok
+test t1_cross_row_pairing_does_not_fire ... ok
+test lint_self_test ... ok
+test t1_same_line_pairing_on_frozen_interval_core ... ok
+test unknown_readme_is_never_clean ... ok
+test frozen_fixture_hashes_match_preregistration ... ok
+test vacuous_headline_d1 ... ok
+test e_process_clean_one_of_one ... ok
+test two_number_rules_on_scaffolding ... ok
+test scaffolding_five_of_five_flagged ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+   Doc-tests honesty-oracle
+
+running 2 tests
+test src/lib.rs - (line 13) ... ok
+test src/lib.rs - ReadmeDoctests (line 68) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.4
+    Checking weight-journal v0.1.2
+    Checking receipt-ledger v0.1.0
+    Checking polyglot-conformance v0.1.1
+    Checking constraint-gate v0.1.0
+    Checking constraint-vacuity-lint v0.1.0
+    Checking honesty-oracle v0.1.0 (/home/proart/tmp/rootgate/honesty-oracle)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.01s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY honesty-oracle feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
